@@ -106,7 +106,8 @@ k2.metric(
     f"Operating Cash Flow ({timeframe})",
     f"${ocf:,.0f}",
     f"-${ar_holdback:,.0f} vs. Profit",
-    delta_color="inverse" if conversion_ratio < 80 else "normal",
+    delta_color="normal" if conversion_ratio < 80 else "inverse",
+    #delta_color="inverse" if conversion_ratio < 80 else "normal",
 )
 k3.metric(
     "Cash-to-Profit Ratio",
