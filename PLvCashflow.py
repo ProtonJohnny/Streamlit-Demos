@@ -113,7 +113,8 @@ k3.metric(
     "Cash-to-Profit Ratio",
     f"{conversion_ratio:.1f}%",
     "Target: ≥ 80%",
-    delta_color="off",
+    delta_color="normal" if conversion_ratio < 80 else "inverse",
+    #delta_color="off",
 )
 k4.metric("Uncollected Invoices (AR)", f"${ar_balance:,.0f}", "Ending Balance", delta_color="off")
 
