@@ -6,7 +6,8 @@ import streamlit as st
 st.set_page_config(
     page_title="P&L vs. Cash Flow Executive Dashboard",
     page_icon="📊",
-    layout="stretch",
+    width='stretch
+    #layout="wide",
 )
 
 # Custom CSS for clean KPI card styling
